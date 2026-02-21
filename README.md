@@ -1,16 +1,22 @@
-# React + Vite
+Para o projeto de lista de tarefas com React + Redux:
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Lista de tarefas
 
-Currently, two official plugins are available:
+## Como executar
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+1. Baixe o projeto ou clone o repositório.
 
-## React Compiler
+Para clonar, digite no terminal: git clone https://github.com/yuri-c99/task-list.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+2. Vá para a pasta do projeto com o comando cd task-list.
 
-## Expanding the ESLint configuration
+3. Instale as dependências: Redux Toolkit e React Redux.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+npm install @reduxjs/toolkit react-redux
+
+4. Execute o comando npm run dev.
+
+## Tecnologias usadas
+
+HTML, CSS, JavaScript, React e Redux.
+
